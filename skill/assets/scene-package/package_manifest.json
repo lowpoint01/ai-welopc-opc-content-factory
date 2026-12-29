@@ -1,0 +1,25 @@
+{
+  "name": "OPC 内容工厂场景包",
+  "purpose": "从公众号链接、文章截图、商品素材或 AI 视频案例出发，拆解内容与图片，生成公众号图文、配图提示词、本地审稿 HTML、公众号草稿 HTML，并预留公众号草稿箱导入接口。",
+  "folders": {
+    "source": "公众号原文、正文文本、图片 URL 和元数据",
+    "images": "文章配图、生图结果、案例截图",
+    "media": "视频、音频、剪辑样例",
+    "prompts": "配图提示词、文章提示词、视频提示词、复盘模板",
+    "draft": "公众号草稿箱 dry-run payload 和导入结果"
+  },
+  "scripts": {
+    "extract_mp_article.py": "提取公众号链接内容",
+    "create_article_workspace.py": "创建标准文章工作区",
+    "push_wechat_draft.py": "将完成 HTML 导入公众号草稿箱"
+  },
+  "templates": {
+    "article_preview_template.html": "本地审稿页模板，可展示图片、音频、视频和折叠提示词",
+    "wechat_draft_template.html": "公众号草稿箱正文模板，使用简单结构和行内样式"
+  },
+  "draft_env": [
+    "WECHAT_APPID",
+    "WECHAT_SECRET",
+    "WECHAT_AUTHOR"
+  ]
+}

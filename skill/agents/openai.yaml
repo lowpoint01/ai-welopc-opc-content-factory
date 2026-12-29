@@ -1,0 +1,7 @@
+interface:
+  display_name: "OPC 内容工厂"
+  short_description: "拆公众号素材并产出 HTML 图文内容包"
+  default_prompt: "使用 $opc-content-factory，把公众号链接和商品素材拆解成一篇结构化 OPC 内容文章，生成配图提示词、HTML 审稿页和公众号草稿箱导入文件。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,44 @@
+{
+  "name": "@ai-welopc/opc-content-factory",
+  "version": "0.1.0",
+  "description": "WelOPC OPC content factory scene pack for WeChat article production, image deconstruction, prompt reverse engineering, and draft import preparation.",
+  "type": "module",
+  "bin": {
+    "opc-content-factory": "bin/opc-content-factory.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "package-manifest.json",
+    "README.md"
+  ],
+  "keywords": [
+    "welopc",
+    "opc",
+    "scene-pack",
+    "wechat",
+    "content-factory",
+    "prompt-engineering"
+  ],
+  "author": "WelOPC",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "smoke": "node ./bin/opc-content-factory.js --help",
+    "pack:dry": "npm pack --dry-run",
+    "publish:dry": "npm publish --access public --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lowpoint01/ai-welopc-opc-content-factory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lowpoint01/ai-welopc-opc-content-factory/issues"
+  }
+}

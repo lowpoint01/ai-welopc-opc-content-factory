@@ -1,0 +1,39 @@
+{
+  "id": "opc-content-factory",
+  "name": "OPC 内容工厂",
+  "packageName": "@ai-welopc/opc-content-factory",
+  "version": "0.1.0",
+  "listedAt": "2026-05-20",
+  "category": "公众号内容",
+  "installCommand": "npx @ai-welopc/cli add opc-content-factory",
+  "directNpxCommand": "npx @ai-welopc/opc-content-factory init \"女装带货 OPC 文章\" --root ./articles",
+  "summary": "从公众号链接、商品图、工作流 demo 或文章截图出发，拆解内容与图片，反推提示词，生成配图脚本、HTML 审稿页和公众号草稿箱导入准备文件。",
+  "bundle": {
+    "skill": "skill/SKILL.md",
+    "references": "skill/references/",
+    "scripts": "skill/scripts/",
+    "assets": "skill/assets/",
+    "agentConfig": "skill/agents/openai.yaml"
+  },
+  "outputs": [
+    "article_preview.html",
+    "wechat_draft.html",
+    "draft/wechat_draft_payload.json",
+    "prompts/article_image_prompts.md",
+    "images/",
+    "media/"
+  ],
+  "capabilities": [
+    "公众号链接自动提取",
+    "图片理解与提示词反推",
+    "公众号格式与内容框架",
+    "文章配图脚本",
+    "HTML 主交付",
+    "公众号草稿箱 dry-run"
+  ],
+  "safetyBoundary": [
+    "只预留或创建公众号草稿箱，不自动发布、不群发",
+    "不输出密钥、Cookie、token 或后台敏感数据",
+    "公开内容避免旧平台品牌名、水印和真实第三方 logo"
+  ]
+}
